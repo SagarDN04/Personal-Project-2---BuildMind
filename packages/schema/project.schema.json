@@ -1,0 +1,1122 @@
+{
+  "$defs": {
+    "BeamElement": {
+      "additionalProperties": false,
+      "description": "Conceptual horizontal beam geometry (elevationM is top-of-beam relative to level).",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "beam",
+          "default": "beam",
+          "title": "Type",
+          "type": "string"
+        },
+        "levelId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Levelid",
+          "type": "string"
+        },
+        "start": {
+          "$ref": "#/$defs/Point2D"
+        },
+        "end": {
+          "$ref": "#/$defs/Point2D"
+        },
+        "widthM": {
+          "default": 0.23,
+          "maximum": 2.0,
+          "minimum": 0.1,
+          "title": "Widthm",
+          "type": "number"
+        },
+        "depthM": {
+          "default": 0.45,
+          "maximum": 3.0,
+          "minimum": 0.1,
+          "title": "Depthm",
+          "type": "number"
+        },
+        "elevationM": {
+          "default": 3.0,
+          "maximum": 20.0,
+          "minimum": 0.5,
+          "title": "Elevationm",
+          "type": "number"
+        },
+        "materialId": {
+          "default": "mat-rcc-m25",
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Materialid",
+          "type": "string"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "levelId",
+        "start",
+        "end"
+      ],
+      "title": "BeamElement",
+      "type": "object"
+    },
+    "ColumnElement": {
+      "additionalProperties": false,
+      "description": "Conceptual vertical column geometry (not an engineered structural design).",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "column",
+          "default": "column",
+          "title": "Type",
+          "type": "string"
+        },
+        "levelId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Levelid",
+          "type": "string"
+        },
+        "position": {
+          "$ref": "#/$defs/Point2D"
+        },
+        "shape": {
+          "default": "rectangular",
+          "enum": [
+            "rectangular",
+            "circular"
+          ],
+          "title": "Shape",
+          "type": "string"
+        },
+        "widthM": {
+          "default": 0.3,
+          "maximum": 3.0,
+          "minimum": 0.1,
+          "title": "Widthm",
+          "type": "number"
+        },
+        "depthM": {
+          "default": 0.3,
+          "maximum": 3.0,
+          "minimum": 0.1,
+          "title": "Depthm",
+          "type": "number"
+        },
+        "diameterM": {
+          "anyOf": [
+            {
+              "maximum": 3.0,
+              "minimum": 0.1,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Diameterm"
+        },
+        "heightM": {
+          "default": 3.0,
+          "maximum": 20.0,
+          "minimum": 0.5,
+          "title": "Heightm",
+          "type": "number"
+        },
+        "rotationDeg": {
+          "default": 0.0,
+          "maximum": 360.0,
+          "minimum": -360.0,
+          "title": "Rotationdeg",
+          "type": "number"
+        },
+        "materialId": {
+          "default": "mat-rcc-m25",
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Materialid",
+          "type": "string"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "levelId",
+        "position"
+      ],
+      "title": "ColumnElement",
+      "type": "object"
+    },
+    "Level": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "elevationM": {
+          "default": 0.0,
+          "maximum": 500.0,
+          "minimum": -100.0,
+          "title": "Elevationm",
+          "type": "number"
+        },
+        "floorToFloorHeightM": {
+          "default": 3.0,
+          "maximum": 20.0,
+          "minimum": 1.5,
+          "title": "Floortofloorheightm",
+          "type": "number"
+        },
+        "orderIndex": {
+          "default": 0,
+          "maximum": 200,
+          "minimum": -20,
+          "title": "Orderindex",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "title": "Level",
+      "type": "object"
+    },
+    "MaterialDefinition": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 120,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "masonry",
+            "concrete",
+            "timber",
+            "metal",
+            "glazing",
+            "finish",
+            "stone",
+            "other"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "defaultThicknessM": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "maximum": 5.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Defaultthicknessm"
+        },
+        "colorHex": {
+          "default": "#cbd5e1",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "title": "Colorhex",
+          "type": "string"
+        },
+        "roughness": {
+          "default": 0.8,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Roughness",
+          "type": "number"
+        },
+        "metalness": {
+          "default": 0.05,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Metalness",
+          "type": "number"
+        },
+        "opacity": {
+          "default": 1.0,
+          "maximum": 1.0,
+          "minimum": 0.05,
+          "title": "Opacity",
+          "type": "number"
+        },
+        "textureHint": {
+          "anyOf": [
+            {
+              "maxLength": 64,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Texturehint"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category"
+      ],
+      "title": "MaterialDefinition",
+      "type": "object"
+    },
+    "OpeningElement": {
+      "additionalProperties": false,
+      "description": "Hosted opening where offsetAlongWallM is measured from host wall start to opening start.",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "door",
+            "window",
+            "opening"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "levelId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Levelid",
+          "type": "string"
+        },
+        "hostWallId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Hostwallid",
+          "type": "string"
+        },
+        "offsetAlongWallM": {
+          "maximum": 10000.0,
+          "minimum": 0.0,
+          "title": "Offsetalongwallm",
+          "type": "number"
+        },
+        "widthM": {
+          "maximum": 12.0,
+          "minimum": 0.2,
+          "title": "Widthm",
+          "type": "number"
+        },
+        "heightM": {
+          "maximum": 10.0,
+          "minimum": 0.2,
+          "title": "Heightm",
+          "type": "number"
+        },
+        "sillHeightM": {
+          "default": 0.0,
+          "maximum": 15.0,
+          "minimum": 0.0,
+          "title": "Sillheightm",
+          "type": "number"
+        },
+        "swingDirection": {
+          "default": "left_in",
+          "enum": [
+            "left_in",
+            "right_in",
+            "left_out",
+            "right_out",
+            "sliding",
+            "none"
+          ],
+          "title": "Swingdirection",
+          "type": "string"
+        },
+        "leafCount": {
+          "default": 1,
+          "enum": [
+            1,
+            2
+          ],
+          "title": "Leafcount",
+          "type": "integer"
+        },
+        "frameThicknessM": {
+          "default": 0.05,
+          "maximum": 0.25,
+          "minimum": 0.01,
+          "title": "Framethicknessm",
+          "type": "number"
+        },
+        "materialId": {
+          "default": "mat-timber-door",
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Materialid",
+          "type": "string"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "levelId",
+        "hostWallId",
+        "offsetAlongWallM",
+        "widthM",
+        "heightM"
+      ],
+      "title": "OpeningElement",
+      "type": "object"
+    },
+    "PlanningParams": {
+      "additionalProperties": false,
+      "properties": {
+        "targetBudgetInrPaise": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Targetbudgetinrpaise"
+        },
+        "estimateScenario": {
+          "default": "standard",
+          "enum": [
+            "economy",
+            "standard",
+            "premium",
+            "custom"
+          ],
+          "title": "Estimatescenario",
+          "type": "string"
+        }
+      },
+      "title": "PlanningParams",
+      "type": "object"
+    },
+    "Point2D": {
+      "additionalProperties": false,
+      "description": "Local Cartesian coordinate in SI meters.",
+      "properties": {
+        "x": {
+          "maximum": 100000.0,
+          "minimum": -100000.0,
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "maximum": 100000.0,
+          "minimum": -100000.0,
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y"
+      ],
+      "title": "Point2D",
+      "type": "object"
+    },
+    "ProjectElements": {
+      "additionalProperties": false,
+      "description": "Canonical physical and drafting collections.",
+      "properties": {
+        "walls": {
+          "items": {
+            "$ref": "#/$defs/WallElement"
+          },
+          "title": "Walls",
+          "type": "array"
+        },
+        "openings": {
+          "items": {
+            "$ref": "#/$defs/OpeningElement"
+          },
+          "title": "Openings",
+          "type": "array"
+        },
+        "rooms": {
+          "items": {
+            "$ref": "#/$defs/RoomElement"
+          },
+          "title": "Rooms",
+          "type": "array"
+        },
+        "columns": {
+          "items": {
+            "$ref": "#/$defs/ColumnElement"
+          },
+          "title": "Columns",
+          "type": "array"
+        },
+        "beams": {
+          "items": {
+            "$ref": "#/$defs/BeamElement"
+          },
+          "title": "Beams",
+          "type": "array"
+        },
+        "slabs": {
+          "items": {
+            "$ref": "#/$defs/SlabElement"
+          },
+          "title": "Slabs",
+          "type": "array"
+        },
+        "stairs": {
+          "items": {
+            "$ref": "#/$defs/StairElement"
+          },
+          "title": "Stairs",
+          "type": "array"
+        },
+        "roofs": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Roofs",
+          "type": "array"
+        },
+        "dimensions": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Dimensions",
+          "type": "array"
+        },
+        "annotations": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Annotations",
+          "type": "array"
+        },
+        "draftingEntities": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Draftingentities",
+          "type": "array"
+        }
+      },
+      "title": "ProjectElements",
+      "type": "object"
+    },
+    "ProjectMetadata": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "maxLength": 2000,
+          "title": "Description",
+          "type": "string"
+        },
+        "buildingType": {
+          "default": "residential",
+          "enum": [
+            "residential",
+            "commercial",
+            "mixed",
+            "institutional"
+          ],
+          "title": "Buildingtype",
+          "type": "string"
+        },
+        "clientName": {
+          "default": "",
+          "maxLength": 200,
+          "title": "Clientname",
+          "type": "string"
+        },
+        "author": {
+          "default": "",
+          "maxLength": 200,
+          "title": "Author",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "ProjectMetadata",
+      "type": "object"
+    },
+    "RegionConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "country": {
+          "default": "India",
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Country",
+          "type": "string"
+        },
+        "state": {
+          "default": "Maharashtra",
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "State",
+          "type": "string"
+        },
+        "city": {
+          "default": "Kolhapur",
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "City",
+          "type": "string"
+        },
+        "currency": {
+          "const": "INR",
+          "default": "INR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "timezone": {
+          "default": "Asia/Kolkata",
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Timezone",
+          "type": "string"
+        }
+      },
+      "title": "RegionConfig",
+      "type": "object"
+    },
+    "RoomElement": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "room",
+          "default": "room",
+          "title": "Type",
+          "type": "string"
+        },
+        "levelId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Levelid",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "polygon": {
+          "items": {
+            "$ref": "#/$defs/Point2D"
+          },
+          "minItems": 3,
+          "title": "Polygon",
+          "type": "array"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "levelId",
+        "name",
+        "polygon"
+      ],
+      "title": "RoomElement",
+      "type": "object"
+    },
+    "SiteConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "plotWidthM": {
+          "default": 9.144,
+          "maximum": 10000.0,
+          "minimum": 1.0,
+          "title": "Plotwidthm",
+          "type": "number"
+        },
+        "plotDepthM": {
+          "default": 12.192,
+          "maximum": 10000.0,
+          "minimum": 1.0,
+          "title": "Plotdepthm",
+          "type": "number"
+        },
+        "northAngleDeg": {
+          "default": 0.0,
+          "exclusiveMaximum": 360.0,
+          "minimum": 0.0,
+          "title": "Northangledeg",
+          "type": "number"
+        },
+        "coordinateSystem": {
+          "const": "local_cartesian_meters",
+          "default": "local_cartesian_meters",
+          "title": "Coordinatesystem",
+          "type": "string"
+        }
+      },
+      "title": "SiteConfig",
+      "type": "object"
+    },
+    "SlabElement": {
+      "additionalProperties": false,
+      "description": "Conceptual architectural floor/roof slab element.",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "slab",
+          "default": "slab",
+          "title": "Type",
+          "type": "string"
+        },
+        "levelId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Levelid",
+          "type": "string"
+        },
+        "polygon": {
+          "items": {
+            "$ref": "#/$defs/Point2D"
+          },
+          "minItems": 3,
+          "title": "Polygon",
+          "type": "array"
+        },
+        "thicknessM": {
+          "default": 0.15,
+          "maximum": 2.0,
+          "minimum": 0.05,
+          "title": "Thicknessm",
+          "type": "number"
+        },
+        "elevationOffsetM": {
+          "default": 0.0,
+          "maximum": 20.0,
+          "minimum": -10.0,
+          "title": "Elevationoffsetm",
+          "type": "number"
+        },
+        "materialId": {
+          "default": "mat-rcc-m25",
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Materialid",
+          "type": "string"
+        },
+        "source": {
+          "default": "manual",
+          "enum": [
+            "manual",
+            "room_derived"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "associatedRoomId": {
+          "anyOf": [
+            {
+              "maxLength": 64,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Associatedroomid"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "levelId",
+        "polygon"
+      ],
+      "title": "SlabElement",
+      "type": "object"
+    },
+    "StairElement": {
+      "additionalProperties": false,
+      "description": "Preliminary straight-flight staircase MVP (not certified for statutory compliance).",
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "stair",
+          "default": "stair",
+          "title": "Type",
+          "type": "string"
+        },
+        "levelId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Levelid",
+          "type": "string"
+        },
+        "destinationLevelId": {
+          "anyOf": [
+            {
+              "maxLength": 64,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Destinationlevelid"
+        },
+        "start": {
+          "$ref": "#/$defs/Point2D"
+        },
+        "directionDeg": {
+          "default": 0.0,
+          "maximum": 360.0,
+          "minimum": -360.0,
+          "title": "Directiondeg",
+          "type": "number"
+        },
+        "widthM": {
+          "default": 1.0,
+          "maximum": 5.0,
+          "minimum": 0.6,
+          "title": "Widthm",
+          "type": "number"
+        },
+        "totalRiseM": {
+          "default": 3.0,
+          "maximum": 10.0,
+          "minimum": 0.5,
+          "title": "Totalrisem",
+          "type": "number"
+        },
+        "riserCount": {
+          "default": 16,
+          "maximum": 50,
+          "minimum": 2,
+          "title": "Risercount",
+          "type": "integer"
+        },
+        "treadDepthM": {
+          "default": 0.25,
+          "maximum": 0.6,
+          "minimum": 0.15,
+          "title": "Treaddepthm",
+          "type": "number"
+        },
+        "landingLengthM": {
+          "default": 0.0,
+          "maximum": 5.0,
+          "minimum": 0.0,
+          "title": "Landinglengthm",
+          "type": "number"
+        },
+        "materialId": {
+          "default": "mat-rcc-m25",
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Materialid",
+          "type": "string"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "levelId",
+        "start"
+      ],
+      "title": "StairElement",
+      "type": "object"
+    },
+    "UnitConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "internalLengthUnit": {
+          "const": "m",
+          "default": "m",
+          "title": "Internallengthunit",
+          "type": "string"
+        },
+        "lengthDisplayUnit": {
+          "default": "m",
+          "enum": [
+            "m",
+            "cm",
+            "mm",
+            "ft",
+            "in"
+          ],
+          "title": "Lengthdisplayunit",
+          "type": "string"
+        },
+        "areaDisplayUnit": {
+          "default": "sqm",
+          "enum": [
+            "sqm",
+            "sqft"
+          ],
+          "title": "Areadisplayunit",
+          "type": "string"
+        },
+        "volumeDisplayUnit": {
+          "default": "cum",
+          "enum": [
+            "cum",
+            "cuft"
+          ],
+          "title": "Volumedisplayunit",
+          "type": "string"
+        }
+      },
+      "title": "UnitConfig",
+      "type": "object"
+    },
+    "WallElement": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "const": "wall",
+          "default": "wall",
+          "title": "Type",
+          "type": "string"
+        },
+        "levelId": {
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Levelid",
+          "type": "string"
+        },
+        "start": {
+          "$ref": "#/$defs/Point2D"
+        },
+        "end": {
+          "$ref": "#/$defs/Point2D"
+        },
+        "thicknessM": {
+          "default": 0.23,
+          "maximum": 2.0,
+          "minimum": 0.05,
+          "title": "Thicknessm",
+          "type": "number"
+        },
+        "heightM": {
+          "default": 3.0,
+          "maximum": 20.0,
+          "minimum": 0.5,
+          "title": "Heightm",
+          "type": "number"
+        },
+        "materialId": {
+          "default": "mat-brick-masonry",
+          "maxLength": 64,
+          "minLength": 1,
+          "title": "Materialid",
+          "type": "string"
+        },
+        "isExternal": {
+          "default": true,
+          "title": "Isexternal",
+          "type": "boolean"
+        },
+        "locked": {
+          "default": false,
+          "title": "Locked",
+          "type": "boolean"
+        },
+        "metadata": {
+          "additionalProperties": true,
+          "title": "Metadata",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "levelId",
+        "start",
+        "end"
+      ],
+      "title": "WallElement",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Authoritative, single-source-of-truth canonical building project model.",
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0",
+      "default": "1.0.0",
+      "title": "Schemaversion",
+      "type": "string"
+    },
+    "revision": {
+      "default": 0,
+      "minimum": 0,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "projectId": {
+      "format": "uuid",
+      "title": "Projectid",
+      "type": "string"
+    },
+    "createdAt": {
+      "format": "date-time",
+      "title": "Createdat",
+      "type": "string"
+    },
+    "updatedAt": {
+      "format": "date-time",
+      "title": "Updatedat",
+      "type": "string"
+    },
+    "metadata": {
+      "$ref": "#/$defs/ProjectMetadata"
+    },
+    "units": {
+      "$ref": "#/$defs/UnitConfig"
+    },
+    "region": {
+      "$ref": "#/$defs/RegionConfig"
+    },
+    "site": {
+      "$ref": "#/$defs/SiteConfig"
+    },
+    "levels": {
+      "items": {
+        "$ref": "#/$defs/Level"
+      },
+      "minItems": 1,
+      "title": "Levels",
+      "type": "array"
+    },
+    "materials": {
+      "items": {
+        "$ref": "#/$defs/MaterialDefinition"
+      },
+      "title": "Materials",
+      "type": "array"
+    },
+    "elements": {
+      "$ref": "#/$defs/ProjectElements"
+    },
+    "planningParams": {
+      "$ref": "#/$defs/PlanningParams"
+    },
+    "extensions": {
+      "additionalProperties": true,
+      "title": "Extensions",
+      "type": "object"
+    }
+  },
+  "required": [
+    "projectId",
+    "createdAt",
+    "updatedAt",
+    "metadata",
+    "levels"
+  ],
+  "title": "ProjectModel",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

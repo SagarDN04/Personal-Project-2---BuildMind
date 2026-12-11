@@ -1,0 +1,2086 @@
+{
+  "notice": "GOLDEN DEMONSTRATION PLANNING FIXTURE \u2014 All rates & productivity rates are illustrative testing values only.",
+  "project": {
+    "schemaVersion": "1.0.0",
+    "revision": 0,
+    "projectId": "44444444-4444-4444-8444-444444444444",
+    "createdAt": "2026-03-01T00:00:00Z",
+    "updatedAt": "2026-03-01T00:00:00Z",
+    "metadata": {
+      "name": "Golden 2-Storey Kolhapur House",
+      "description": "",
+      "buildingType": "residential",
+      "clientName": "",
+      "author": ""
+    },
+    "units": {
+      "internalLengthUnit": "m",
+      "lengthDisplayUnit": "m",
+      "areaDisplayUnit": "sqm",
+      "volumeDisplayUnit": "cum"
+    },
+    "region": {
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Kolhapur",
+      "currency": "INR",
+      "timezone": "Asia/Kolkata"
+    },
+    "site": {
+      "plotWidthM": 9.144,
+      "plotDepthM": 12.192,
+      "northAngleDeg": 0.0,
+      "coordinateSystem": "local_cartesian_meters"
+    },
+    "levels": [
+      {
+        "id": "lvl-g",
+        "name": "Ground Floor",
+        "elevationM": 0.0,
+        "floorToFloorHeightM": 3.0,
+        "orderIndex": 0
+      },
+      {
+        "id": "lvl-1",
+        "name": "First Floor",
+        "elevationM": 3.0,
+        "floorToFloorHeightM": 3.0,
+        "orderIndex": 1
+      }
+    ],
+    "materials": [
+      {
+        "id": "mat-brick-masonry",
+        "name": "Burnt Clay Brick Masonry (230 mm)",
+        "category": "masonry",
+        "defaultThicknessM": 0.23,
+        "colorHex": "#b45309",
+        "roughness": 0.88,
+        "metalness": 0.02,
+        "opacity": 1.0,
+        "textureHint": "brick",
+        "metadata": {}
+      },
+      {
+        "id": "mat-aac-block",
+        "name": "AAC Block Masonry (150 mm)",
+        "category": "masonry",
+        "defaultThicknessM": 0.15,
+        "colorHex": "#cbd5e1",
+        "roughness": 0.85,
+        "metalness": 0.02,
+        "opacity": 1.0,
+        "textureHint": "aac",
+        "metadata": {}
+      },
+      {
+        "id": "mat-rcc-m25",
+        "name": "Reinforced Cement Concrete M25",
+        "category": "concrete",
+        "defaultThicknessM": null,
+        "colorHex": "#94a3b8",
+        "roughness": 0.8,
+        "metalness": 0.05,
+        "opacity": 1.0,
+        "textureHint": "concrete",
+        "metadata": {}
+      },
+      {
+        "id": "mat-cement-plaster",
+        "name": "Cement Plaster Finish",
+        "category": "finish",
+        "defaultThicknessM": null,
+        "colorHex": "#e2e8f0",
+        "roughness": 0.75,
+        "metalness": 0.02,
+        "opacity": 1.0,
+        "textureHint": "plaster",
+        "metadata": {}
+      },
+      {
+        "id": "mat-timber-door",
+        "name": "Seasoned Teak / Flush Timber Door",
+        "category": "timber",
+        "defaultThicknessM": null,
+        "colorHex": "#92400e",
+        "roughness": 0.6,
+        "metalness": 0.05,
+        "opacity": 1.0,
+        "textureHint": "timber",
+        "metadata": {}
+      },
+      {
+        "id": "mat-upvc-window",
+        "name": "uPVC Glazed Window",
+        "category": "glazing",
+        "defaultThicknessM": null,
+        "colorHex": "#38bdf8",
+        "roughness": 0.15,
+        "metalness": 0.1,
+        "opacity": 0.45,
+        "textureHint": "glass",
+        "metadata": {}
+      },
+      {
+        "id": "mat-structural-steel",
+        "name": "Structural Steel Section",
+        "category": "metal",
+        "defaultThicknessM": null,
+        "colorHex": "#475569",
+        "roughness": 0.35,
+        "metalness": 0.85,
+        "opacity": 1.0,
+        "textureHint": "steel",
+        "metadata": {}
+      },
+      {
+        "id": "mat-ceramic-tile",
+        "name": "Vitrified / Ceramic Floor Tile",
+        "category": "finish",
+        "defaultThicknessM": null,
+        "colorHex": "#f1f5f9",
+        "roughness": 0.3,
+        "metalness": 0.05,
+        "opacity": 1.0,
+        "textureHint": "tile",
+        "metadata": {}
+      },
+      {
+        "id": "mat-kota-stone",
+        "name": "Polished Kota / Shahabad Stone",
+        "category": "stone",
+        "defaultThicknessM": null,
+        "colorHex": "#64748b",
+        "roughness": 0.55,
+        "metalness": 0.05,
+        "opacity": 1.0,
+        "textureHint": "stone",
+        "metadata": {}
+      }
+    ],
+    "elements": {
+      "walls": [
+        {
+          "id": "w-g1",
+          "type": "wall",
+          "levelId": "lvl-g",
+          "start": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "thicknessM": 0.23,
+          "heightM": 3.0,
+          "materialId": "mat-brick-masonry",
+          "isExternal": true,
+          "locked": false,
+          "metadata": {}
+        },
+        {
+          "id": "w-g2",
+          "type": "wall",
+          "levelId": "lvl-g",
+          "start": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 4.0
+          },
+          "thicknessM": 0.23,
+          "heightM": 3.0,
+          "materialId": "mat-brick-masonry",
+          "isExternal": true,
+          "locked": false,
+          "metadata": {}
+        },
+        {
+          "id": "w-g3",
+          "type": "wall",
+          "levelId": "lvl-g",
+          "start": {
+            "x": 6.0,
+            "y": 4.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 4.0
+          },
+          "thicknessM": 0.23,
+          "heightM": 3.0,
+          "materialId": "mat-brick-masonry",
+          "isExternal": true,
+          "locked": false,
+          "metadata": {}
+        },
+        {
+          "id": "w-g4",
+          "type": "wall",
+          "levelId": "lvl-g",
+          "start": {
+            "x": 0.0,
+            "y": 4.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "thicknessM": 0.23,
+          "heightM": 3.0,
+          "materialId": "mat-brick-masonry",
+          "isExternal": true,
+          "locked": false,
+          "metadata": {}
+        },
+        {
+          "id": "w-11",
+          "type": "wall",
+          "levelId": "lvl-1",
+          "start": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "thicknessM": 0.23,
+          "heightM": 3.0,
+          "materialId": "mat-brick-masonry",
+          "isExternal": true,
+          "locked": false,
+          "metadata": {}
+        },
+        {
+          "id": "w-12",
+          "type": "wall",
+          "levelId": "lvl-1",
+          "start": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "end": {
+            "x": 6.0,
+            "y": 4.0
+          },
+          "thicknessM": 0.23,
+          "heightM": 3.0,
+          "materialId": "mat-brick-masonry",
+          "isExternal": true,
+          "locked": false,
+          "metadata": {}
+        },
+        {
+          "id": "w-13",
+          "type": "wall",
+          "levelId": "lvl-1",
+          "start": {
+            "x": 6.0,
+            "y": 4.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 4.0
+          },
+          "thicknessM": 0.23,
+          "heightM": 3.0,
+          "materialId": "mat-brick-masonry",
+          "isExternal": true,
+          "locked": false,
+          "metadata": {}
+        },
+        {
+          "id": "w-14",
+          "type": "wall",
+          "levelId": "lvl-1",
+          "start": {
+            "x": 0.0,
+            "y": 4.0
+          },
+          "end": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "thicknessM": 0.23,
+          "heightM": 3.0,
+          "materialId": "mat-brick-masonry",
+          "isExternal": true,
+          "locked": false,
+          "metadata": {}
+        }
+      ],
+      "openings": [
+        {
+          "id": "d-g1",
+          "type": "door",
+          "levelId": "lvl-g",
+          "hostWallId": "w-g1",
+          "offsetAlongWallM": 1.5,
+          "widthM": 0.9,
+          "heightM": 2.1,
+          "sillHeightM": 0.0,
+          "swingDirection": "left_in",
+          "leafCount": 1,
+          "frameThicknessM": 0.05,
+          "materialId": "mat-timber-door",
+          "metadata": {}
+        },
+        {
+          "id": "d-11",
+          "type": "door",
+          "levelId": "lvl-1",
+          "hostWallId": "w-11",
+          "offsetAlongWallM": 1.5,
+          "widthM": 0.9,
+          "heightM": 2.1,
+          "sillHeightM": 0.0,
+          "swingDirection": "left_in",
+          "leafCount": 1,
+          "frameThicknessM": 0.05,
+          "materialId": "mat-timber-door",
+          "metadata": {}
+        }
+      ],
+      "rooms": [],
+      "columns": [
+        {
+          "id": "col-g1",
+          "type": "column",
+          "levelId": "lvl-g",
+          "position": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "shape": "rectangular",
+          "widthM": 0.3,
+          "depthM": 0.3,
+          "diameterM": null,
+          "heightM": 3.0,
+          "rotationDeg": 0.0,
+          "materialId": "mat-rcc-m25",
+          "metadata": {}
+        },
+        {
+          "id": "col-11",
+          "type": "column",
+          "levelId": "lvl-1",
+          "position": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "shape": "rectangular",
+          "widthM": 0.3,
+          "depthM": 0.3,
+          "diameterM": null,
+          "heightM": 3.0,
+          "rotationDeg": 0.0,
+          "materialId": "mat-rcc-m25",
+          "metadata": {}
+        }
+      ],
+      "beams": [],
+      "slabs": [
+        {
+          "id": "slb-g",
+          "type": "slab",
+          "levelId": "lvl-g",
+          "polygon": [
+            {
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "x": 6.0,
+              "y": 0.0
+            },
+            {
+              "x": 6.0,
+              "y": 4.0
+            },
+            {
+              "x": 0.0,
+              "y": 4.0
+            }
+          ],
+          "thicknessM": 0.15,
+          "elevationOffsetM": 0.0,
+          "materialId": "mat-rcc-m25",
+          "source": "manual",
+          "associatedRoomId": null,
+          "metadata": {}
+        },
+        {
+          "id": "slb-1",
+          "type": "slab",
+          "levelId": "lvl-1",
+          "polygon": [
+            {
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "x": 6.0,
+              "y": 0.0
+            },
+            {
+              "x": 6.0,
+              "y": 4.0
+            },
+            {
+              "x": 0.0,
+              "y": 4.0
+            }
+          ],
+          "thicknessM": 0.15,
+          "elevationOffsetM": 0.0,
+          "materialId": "mat-rcc-m25",
+          "source": "manual",
+          "associatedRoomId": null,
+          "metadata": {}
+        }
+      ],
+      "stairs": [],
+      "roofs": [],
+      "dimensions": [],
+      "annotations": [],
+      "draftingEntities": []
+    },
+    "planningParams": {
+      "targetBudgetInrPaise": null,
+      "estimateScenario": "standard"
+    },
+    "extensions": {}
+  },
+  "schedule": {
+    "schemaVersion": "1.0.0",
+    "scheduleId": "golden-p4-sched",
+    "projectId": "44444444-4444-4444-8444-444444444444",
+    "sourceProjectRevision": 0,
+    "sourceQuantityRunId": "96a2f70b-5c59-4336-814b-a63bc7d0f4b7",
+    "sourceEstimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+    "name": "Golden 2-Storey Plan",
+    "scheduleVersion": 1,
+    "revision": 1,
+    "status": "draft",
+    "startDate": "2026-03-02",
+    "targetFinishDate": null,
+    "statusDate": "2026-03-20",
+    "calendarId": "cal-mon-sat",
+    "timezone": "Asia/Kolkata",
+    "allowNegativeLag": true,
+    "wbsNodes": [
+      {
+        "wbsId": "wbs-1-planning",
+        "parentWbsId": null,
+        "code": "1",
+        "name": "Project Planning & Approvals",
+        "description": "",
+        "sortOrder": 1,
+        "scopeClassification": "user_defined",
+        "linkedLevelIds": [],
+        "linkedElementIds": []
+      },
+      {
+        "wbsId": "wbs-2-substructure",
+        "parentWbsId": null,
+        "code": "2",
+        "name": "Site Prep, Excavation & Foundation (Unmodelled Template)",
+        "description": "",
+        "sortOrder": 2,
+        "scopeClassification": "allowance",
+        "linkedLevelIds": [],
+        "linkedElementIds": []
+      },
+      {
+        "wbsId": "wbs-3-structure",
+        "parentWbsId": null,
+        "code": "3",
+        "name": "Structural Frame, Slabs & Staircase",
+        "description": "",
+        "sortOrder": 3,
+        "scopeClassification": "measured",
+        "linkedLevelIds": [
+          "lvl-g",
+          "lvl-1"
+        ],
+        "linkedElementIds": []
+      },
+      {
+        "wbsId": "wbs-4-masonry",
+        "parentWbsId": null,
+        "code": "4",
+        "name": "Masonry Walls",
+        "description": "",
+        "sortOrder": 4,
+        "scopeClassification": "measured",
+        "linkedLevelIds": [
+          "lvl-g",
+          "lvl-1"
+        ],
+        "linkedElementIds": []
+      },
+      {
+        "wbsId": "wbs-5-openings",
+        "parentWbsId": null,
+        "code": "5",
+        "name": "Doors & Windows",
+        "description": "",
+        "sortOrder": 5,
+        "scopeClassification": "measured",
+        "linkedLevelIds": [
+          "lvl-g",
+          "lvl-1"
+        ],
+        "linkedElementIds": []
+      },
+      {
+        "wbsId": "wbs-6-mep",
+        "parentWbsId": null,
+        "code": "6",
+        "name": "Plumbing & Electrical Rough-In (Allowance)",
+        "description": "",
+        "sortOrder": 6,
+        "scopeClassification": "allowance",
+        "linkedLevelIds": [],
+        "linkedElementIds": []
+      },
+      {
+        "wbsId": "wbs-7-finishes",
+        "parentWbsId": null,
+        "code": "7",
+        "name": "Plastering, Flooring & Painting Finishes",
+        "description": "",
+        "sortOrder": 7,
+        "scopeClassification": "measured",
+        "linkedLevelIds": [
+          "lvl-g",
+          "lvl-1"
+        ],
+        "linkedElementIds": []
+      },
+      {
+        "wbsId": "wbs-8-handover",
+        "parentWbsId": null,
+        "code": "8",
+        "name": "Inspection & Handover",
+        "description": "",
+        "sortOrder": 8,
+        "scopeClassification": "user_defined",
+        "linkedLevelIds": [],
+        "linkedElementIds": []
+      }
+    ],
+    "activities": [
+      {
+        "activityId": "act-start-ms",
+        "wbsId": "wbs-1-planning",
+        "code": "MS-00",
+        "name": "Project Mobilization & Start",
+        "description": "",
+        "activityType": "milestone",
+        "category": "planning",
+        "levelId": null,
+        "durationDays": 0.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": null,
+        "quantityUnit": null,
+        "productivityId": null,
+        "productivityRate": null,
+        "crewCount": 1.0,
+        "durationSource": "milestone",
+        "assignedResourceIds": [],
+        "linkedElementIds": [],
+        "linkedBoqItemIds": [],
+        "bimRole": "non_geometric",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 1,
+        "notes": "",
+        "assumptions": [
+          "Project start milestone."
+        ]
+      },
+      {
+        "activityId": "act-tpl-site",
+        "wbsId": "wbs-2-substructure",
+        "code": "TPL-01",
+        "name": "Site Clearing & Layout Marking [Unmodelled Template]",
+        "description": "",
+        "activityType": "task",
+        "category": "site_prep",
+        "levelId": null,
+        "durationDays": 2.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": null,
+        "quantityUnit": null,
+        "productivityId": null,
+        "productivityRate": null,
+        "crewCount": 1.0,
+        "durationSource": "allowance",
+        "assignedResourceIds": [],
+        "linkedElementIds": [],
+        "linkedBoqItemIds": [],
+        "bimRole": "non_geometric",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 2,
+        "notes": "",
+        "assumptions": [
+          "Optional user-approved template for non-modelled site clearing (not measured BIM geometry)."
+        ]
+      },
+      {
+        "activityId": "act-tpl-excavation",
+        "wbsId": "wbs-2-substructure",
+        "code": "TPL-02",
+        "name": "Excavation & Substructure Foundation [Unmodelled Template]",
+        "description": "",
+        "activityType": "task",
+        "category": "foundation",
+        "levelId": null,
+        "durationDays": 6.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": null,
+        "quantityUnit": null,
+        "productivityId": null,
+        "productivityRate": null,
+        "crewCount": 1.0,
+        "durationSource": "allowance",
+        "assignedResourceIds": [],
+        "linkedElementIds": [],
+        "linkedBoqItemIds": [],
+        "bimRole": "non_geometric",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 3,
+        "notes": "",
+        "assumptions": [
+          "Optional user-approved template \u2014 footing geometry is NOT modelled in canonical BIM."
+        ]
+      },
+      {
+        "activityId": "act-lvl-g-columns",
+        "wbsId": "wbs-3-structure",
+        "code": "L1-COL",
+        "name": "Ground Floor \u2014 Column Construction",
+        "description": "",
+        "activityType": "task",
+        "category": "concrete_column",
+        "levelId": "lvl-g",
+        "durationDays": 2.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 0.275,
+        "quantityUnit": "m3",
+        "productivityId": "prod-concrete-col",
+        "productivityRate": 1.8,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-rcc-crew"
+        ],
+        "linkedElementIds": [
+          "col-g1"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0004-con-col-lvl-g-01"
+        ],
+        "bimRole": "primary_construction",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 4,
+        "notes": "",
+        "assumptions": [
+          "Derived from 0.275 m3 @ 1.8 m3/crew-day (demonstration rate)."
+        ]
+      },
+      {
+        "activityId": "act-lvl-g-slab-beam",
+        "wbsId": "wbs-3-structure",
+        "code": "L1-SLB",
+        "name": "Ground Floor \u2014 Slabs, Beams & Stair RCC",
+        "description": "",
+        "activityType": "task",
+        "category": "concrete_slab",
+        "levelId": "lvl-g",
+        "durationDays": 3.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 3.672,
+        "quantityUnit": "m3",
+        "productivityId": "prod-concrete-slab",
+        "productivityRate": 4.5,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-rcc-crew"
+        ],
+        "linkedElementIds": [
+          "slb-g"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0003-con-slb-lvl-g-01"
+        ],
+        "bimRole": "primary_construction",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 5,
+        "notes": "",
+        "assumptions": [
+          "Derived from 3.672 m3 (Column>Slab>Beam precedence) @ 4.5 m3/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-lvl-g-masonry",
+        "wbsId": "wbs-4-masonry",
+        "code": "L1-MAS",
+        "name": "Ground Floor \u2014 Masonry Walls",
+        "description": "",
+        "activityType": "task",
+        "category": "masonry",
+        "levelId": "lvl-g",
+        "durationDays": 8.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 14.034,
+        "quantityUnit": "m3",
+        "productivityId": "prod-masonry-brick",
+        "productivityRate": 2.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-masonry-crew"
+        ],
+        "linkedElementIds": [
+          "w-g1",
+          "w-g2",
+          "w-g3",
+          "w-g4"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0001-mas-lvl-g-230-01"
+        ],
+        "bimRole": "primary_construction",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 6,
+        "notes": "",
+        "assumptions": [
+          "Derived from 14.034 m3 net masonry @ 2.0 m3/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-lvl-g-openings",
+        "wbsId": "wbs-5-openings",
+        "code": "L1-DRW",
+        "name": "Ground Floor \u2014 Door & Window Installation",
+        "description": "",
+        "activityType": "task",
+        "category": "doors_windows",
+        "levelId": "lvl-g",
+        "durationDays": 1.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 2.9,
+        "quantityUnit": "nos",
+        "productivityId": "prod-doors-windows",
+        "productivityRate": 3.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-carpenter-crew"
+        ],
+        "linkedElementIds": [
+          "d-g1"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0005-dor-lvl-g-01",
+          "boq-0006-dora-lvl-g-01"
+        ],
+        "bimRole": "primary_construction",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 7,
+        "notes": "",
+        "assumptions": [
+          "Derived from 2 openings @ 3.0 nos/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-tpl-mep",
+        "wbsId": "wbs-6-mep",
+        "code": "TPL-MEP",
+        "name": "Electrical & Plumbing Rough-In [Unmodelled Template]",
+        "description": "",
+        "activityType": "task",
+        "category": "mep",
+        "levelId": null,
+        "durationDays": 4.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": null,
+        "quantityUnit": null,
+        "productivityId": null,
+        "productivityRate": null,
+        "crewCount": 1.0,
+        "durationSource": "allowance",
+        "assignedResourceIds": [],
+        "linkedElementIds": [],
+        "linkedBoqItemIds": [],
+        "bimRole": "non_geometric",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 8,
+        "notes": "",
+        "assumptions": [
+          "Optional non-geometric MEP rough-in template; piping/conduits are not BIM-modelled."
+        ]
+      },
+      {
+        "activityId": "act-lvl-g-plaster",
+        "wbsId": "wbs-7-finishes",
+        "code": "L1-PLS",
+        "name": "Ground Floor \u2014 Internal & External Plastering",
+        "description": "",
+        "activityType": "task",
+        "category": "plastering",
+        "levelId": "lvl-g",
+        "durationDays": 8.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 142.11,
+        "quantityUnit": "m2",
+        "productivityId": "prod-plastering",
+        "productivityRate": 18.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-finish-crew"
+        ],
+        "linkedElementIds": [
+          "w-g1",
+          "w-g2",
+          "w-g3",
+          "w-g4"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0010-pls-int-lvl-g-01",
+          "boq-0011-pls-ext-lvl-g-01",
+          "boq-0012-pls-clg-lvl-g-01"
+        ],
+        "bimRole": "finish",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 9,
+        "notes": "",
+        "assumptions": [
+          "Finish activity derived from 142.11 m2 plaster area @ 18.0 m2/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-lvl-g-flooring",
+        "wbsId": "wbs-7-finishes",
+        "code": "L1-FLR",
+        "name": "Ground Floor \u2014 Flooring & Skirting",
+        "description": "",
+        "activityType": "task",
+        "category": "flooring",
+        "levelId": "lvl-g",
+        "durationDays": 2.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 23.28,
+        "quantityUnit": "m2",
+        "productivityId": "prod-flooring",
+        "productivityRate": 16.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-finish-crew"
+        ],
+        "linkedElementIds": [
+          "slb-g"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0007-flr-lvl-g-01",
+          "boq-0009-skt-lvl-g-01"
+        ],
+        "bimRole": "finish",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 10,
+        "notes": "",
+        "assumptions": [
+          "Derived from 23.28 m2 clear internal flooring area."
+        ]
+      },
+      {
+        "activityId": "act-lvl-g-painting",
+        "wbsId": "wbs-7-finishes",
+        "code": "L1-PNT",
+        "name": "Ground Floor \u2014 Interior Painting",
+        "description": "",
+        "activityType": "task",
+        "category": "painting",
+        "levelId": "lvl-g",
+        "durationDays": 4.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 144.87,
+        "quantityUnit": "m2",
+        "productivityId": "prod-painting",
+        "productivityRate": 45.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-paint-crew"
+        ],
+        "linkedElementIds": [
+          "w-g1",
+          "w-g2",
+          "w-g3",
+          "w-g4"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0013-pnt-area-lvl-g-01"
+        ],
+        "bimRole": "finish",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 11,
+        "notes": "",
+        "assumptions": [
+          "Derived from 144.87 m2 paint area @ 45.0 m2/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-lvl-1-columns",
+        "wbsId": "wbs-3-structure",
+        "code": "L2-COL",
+        "name": "First Floor \u2014 Column Construction",
+        "description": "",
+        "activityType": "task",
+        "category": "concrete_column",
+        "levelId": "lvl-1",
+        "durationDays": 2.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 0.275,
+        "quantityUnit": "m3",
+        "productivityId": "prod-concrete-col",
+        "productivityRate": 1.8,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-rcc-crew"
+        ],
+        "linkedElementIds": [
+          "col-11"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0018-con-col-lvl-1-01"
+        ],
+        "bimRole": "primary_construction",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 12,
+        "notes": "",
+        "assumptions": [
+          "Derived from 0.275 m3 @ 1.8 m3/crew-day (demonstration rate)."
+        ]
+      },
+      {
+        "activityId": "act-lvl-1-slab-beam",
+        "wbsId": "wbs-3-structure",
+        "code": "L2-SLB",
+        "name": "First Floor \u2014 Slabs, Beams & Stair RCC",
+        "description": "",
+        "activityType": "task",
+        "category": "concrete_slab",
+        "levelId": "lvl-1",
+        "durationDays": 3.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 3.672,
+        "quantityUnit": "m3",
+        "productivityId": "prod-concrete-slab",
+        "productivityRate": 4.5,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-rcc-crew"
+        ],
+        "linkedElementIds": [
+          "slb-1"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0017-con-slb-lvl-1-01"
+        ],
+        "bimRole": "primary_construction",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 13,
+        "notes": "",
+        "assumptions": [
+          "Derived from 3.672 m3 (Column>Slab>Beam precedence) @ 4.5 m3/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-lvl-1-masonry",
+        "wbsId": "wbs-4-masonry",
+        "code": "L2-MAS",
+        "name": "First Floor \u2014 Masonry Walls",
+        "description": "",
+        "activityType": "task",
+        "category": "masonry",
+        "levelId": "lvl-1",
+        "durationDays": 8.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 14.034,
+        "quantityUnit": "m3",
+        "productivityId": "prod-masonry-brick",
+        "productivityRate": 2.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-masonry-crew"
+        ],
+        "linkedElementIds": [
+          "w-11",
+          "w-12",
+          "w-13",
+          "w-14"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0015-mas-lvl-1-230-01"
+        ],
+        "bimRole": "primary_construction",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 14,
+        "notes": "",
+        "assumptions": [
+          "Derived from 14.034 m3 net masonry @ 2.0 m3/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-lvl-1-openings",
+        "wbsId": "wbs-5-openings",
+        "code": "L2-DRW",
+        "name": "First Floor \u2014 Door & Window Installation",
+        "description": "",
+        "activityType": "task",
+        "category": "doors_windows",
+        "levelId": "lvl-1",
+        "durationDays": 1.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 2.9,
+        "quantityUnit": "nos",
+        "productivityId": "prod-doors-windows",
+        "productivityRate": 3.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-carpenter-crew"
+        ],
+        "linkedElementIds": [
+          "d-11"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0019-dor-lvl-1-01",
+          "boq-0020-dora-lvl-1-01"
+        ],
+        "bimRole": "primary_construction",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 15,
+        "notes": "",
+        "assumptions": [
+          "Derived from 2 openings @ 3.0 nos/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-lvl-1-plaster",
+        "wbsId": "wbs-7-finishes",
+        "code": "L2-PLS",
+        "name": "First Floor \u2014 Internal & External Plastering",
+        "description": "",
+        "activityType": "task",
+        "category": "plastering",
+        "levelId": "lvl-1",
+        "durationDays": 8.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 142.11,
+        "quantityUnit": "m2",
+        "productivityId": "prod-plastering",
+        "productivityRate": 18.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-finish-crew"
+        ],
+        "linkedElementIds": [
+          "w-11",
+          "w-12",
+          "w-13",
+          "w-14"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0024-pls-int-lvl-1-01",
+          "boq-0025-pls-ext-lvl-1-01",
+          "boq-0026-pls-clg-lvl-1-01"
+        ],
+        "bimRole": "finish",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 16,
+        "notes": "",
+        "assumptions": [
+          "Finish activity derived from 142.11 m2 plaster area @ 18.0 m2/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-lvl-1-flooring",
+        "wbsId": "wbs-7-finishes",
+        "code": "L2-FLR",
+        "name": "First Floor \u2014 Flooring & Skirting",
+        "description": "",
+        "activityType": "task",
+        "category": "flooring",
+        "levelId": "lvl-1",
+        "durationDays": 2.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 23.28,
+        "quantityUnit": "m2",
+        "productivityId": "prod-flooring",
+        "productivityRate": 16.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-finish-crew"
+        ],
+        "linkedElementIds": [
+          "slb-1"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0021-flr-lvl-1-01",
+          "boq-0023-skt-lvl-1-01"
+        ],
+        "bimRole": "finish",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 17,
+        "notes": "",
+        "assumptions": [
+          "Derived from 23.28 m2 clear internal flooring area."
+        ]
+      },
+      {
+        "activityId": "act-lvl-1-painting",
+        "wbsId": "wbs-7-finishes",
+        "code": "L2-PNT",
+        "name": "First Floor \u2014 Interior Painting",
+        "description": "",
+        "activityType": "task",
+        "category": "painting",
+        "levelId": "lvl-1",
+        "durationDays": 4.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": 144.87,
+        "quantityUnit": "m2",
+        "productivityId": "prod-painting",
+        "productivityRate": 45.0,
+        "crewCount": 1.0,
+        "durationSource": "quantity_derived",
+        "assignedResourceIds": [
+          "res-paint-crew"
+        ],
+        "linkedElementIds": [
+          "w-11",
+          "w-12",
+          "w-13",
+          "w-14"
+        ],
+        "linkedBoqItemIds": [
+          "boq-0027-pnt-area-lvl-1-01"
+        ],
+        "bimRole": "finish",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 18,
+        "notes": "",
+        "assumptions": [
+          "Derived from 144.87 m2 paint area @ 45.0 m2/crew-day."
+        ]
+      },
+      {
+        "activityId": "act-final-inspection",
+        "wbsId": "wbs-8-handover",
+        "code": "QA-99",
+        "name": "Final Quality Inspection & Snagging",
+        "description": "",
+        "activityType": "task",
+        "category": "inspection",
+        "levelId": null,
+        "durationDays": 2.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": null,
+        "quantityUnit": null,
+        "productivityId": null,
+        "productivityRate": null,
+        "crewCount": 1.0,
+        "durationSource": "user_entered",
+        "assignedResourceIds": [],
+        "linkedElementIds": [],
+        "linkedBoqItemIds": [],
+        "bimRole": "inspection",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 19,
+        "notes": "",
+        "assumptions": [
+          "Inspection activity does not alter geometric build status."
+        ]
+      },
+      {
+        "activityId": "act-handover-ms",
+        "wbsId": "wbs-8-handover",
+        "code": "MS-99",
+        "name": "Project Handover Milestone",
+        "description": "",
+        "activityType": "milestone",
+        "category": "handover",
+        "levelId": null,
+        "durationDays": 0.0,
+        "durationUnit": "working_days",
+        "calendarId": "cal-mon-sat",
+        "quantity": null,
+        "quantityUnit": null,
+        "productivityId": null,
+        "productivityRate": null,
+        "crewCount": 1.0,
+        "durationSource": "milestone",
+        "assignedResourceIds": [],
+        "linkedElementIds": [],
+        "linkedBoqItemIds": [],
+        "bimRole": "non_geometric",
+        "constraint": {
+          "constraintType": "asap",
+          "constraintDate": null
+        },
+        "costProfile": "uniform",
+        "sortOrder": 20,
+        "notes": "",
+        "assumptions": []
+      }
+    ],
+    "dependencies": [
+      {
+        "dependencyId": "dep-act-start-ms-act-tpl-site",
+        "predecessorActivityId": "act-start-ms",
+        "successorActivityId": "act-tpl-site",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-tpl-site-act-tpl-excavation",
+        "predecessorActivityId": "act-tpl-site",
+        "successorActivityId": "act-tpl-excavation",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-tpl-excavation-act-lvl-g-columns",
+        "predecessorActivityId": "act-tpl-excavation",
+        "successorActivityId": "act-lvl-g-columns",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-columns-act-lvl-g-slab-beam",
+        "predecessorActivityId": "act-lvl-g-columns",
+        "successorActivityId": "act-lvl-g-slab-beam",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-slab-beam-act-lvl-g-masonry",
+        "predecessorActivityId": "act-lvl-g-slab-beam",
+        "successorActivityId": "act-lvl-g-masonry",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-masonry-act-lvl-g-openings",
+        "predecessorActivityId": "act-lvl-g-masonry",
+        "successorActivityId": "act-lvl-g-openings",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-masonry-act-tpl-mep",
+        "predecessorActivityId": "act-lvl-g-masonry",
+        "successorActivityId": "act-tpl-mep",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-tpl-mep-act-lvl-g-plaster",
+        "predecessorActivityId": "act-tpl-mep",
+        "successorActivityId": "act-lvl-g-plaster",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-openings-act-lvl-g-plaster",
+        "predecessorActivityId": "act-lvl-g-openings",
+        "successorActivityId": "act-lvl-g-plaster",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-plaster-act-lvl-g-flooring",
+        "predecessorActivityId": "act-lvl-g-plaster",
+        "successorActivityId": "act-lvl-g-flooring",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-flooring-act-lvl-g-painting",
+        "predecessorActivityId": "act-lvl-g-flooring",
+        "successorActivityId": "act-lvl-g-painting",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-slab-beam-act-lvl-1-columns",
+        "predecessorActivityId": "act-lvl-g-slab-beam",
+        "successorActivityId": "act-lvl-1-columns",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-1-columns-act-lvl-1-slab-beam",
+        "predecessorActivityId": "act-lvl-1-columns",
+        "successorActivityId": "act-lvl-1-slab-beam",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-1-slab-beam-act-lvl-1-masonry",
+        "predecessorActivityId": "act-lvl-1-slab-beam",
+        "successorActivityId": "act-lvl-1-masonry",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-1-masonry-act-lvl-1-openings",
+        "predecessorActivityId": "act-lvl-1-masonry",
+        "successorActivityId": "act-lvl-1-openings",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-1-openings-act-lvl-1-plaster",
+        "predecessorActivityId": "act-lvl-1-openings",
+        "successorActivityId": "act-lvl-1-plaster",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-1-plaster-act-lvl-1-flooring",
+        "predecessorActivityId": "act-lvl-1-plaster",
+        "successorActivityId": "act-lvl-1-flooring",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-1-flooring-act-lvl-1-painting",
+        "predecessorActivityId": "act-lvl-1-flooring",
+        "successorActivityId": "act-lvl-1-painting",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-g-painting-act-final-inspection",
+        "predecessorActivityId": "act-lvl-g-painting",
+        "successorActivityId": "act-final-inspection",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-lvl-1-painting-act-final-inspection",
+        "predecessorActivityId": "act-lvl-1-painting",
+        "successorActivityId": "act-final-inspection",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      },
+      {
+        "dependencyId": "dep-act-final-inspection-act-handover-ms",
+        "predecessorActivityId": "act-final-inspection",
+        "successorActivityId": "act-handover-ms",
+        "relationshipType": "FS",
+        "lagDays": 0.0,
+        "lagCalendarPolicy": "successor"
+      }
+    ],
+    "calendars": [
+      {
+        "calendarId": "cal-mon-sat",
+        "name": "Standard Mon-Sat (8h/day, Asia/Kolkata)",
+        "calendarVersion": 1,
+        "timezone": "Asia/Kolkata",
+        "workingWeekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hoursPerDay": 8.0,
+        "workStartHour": 9,
+        "templateKind": "mon_sat",
+        "holidays": [],
+        "exceptions": [],
+        "assumptions": "Monday-Saturday working days; Sunday off; half-open [start, finish) working-day slots."
+      },
+      {
+        "calendarId": "cal-mon-fri",
+        "name": "5-Day Week Mon-Fri (8h/day, Asia/Kolkata)",
+        "calendarVersion": 1,
+        "timezone": "Asia/Kolkata",
+        "workingWeekdays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "hoursPerDay": 8.0,
+        "workStartHour": 9,
+        "templateKind": "mon_fri",
+        "holidays": [],
+        "exceptions": [],
+        "assumptions": "Monday-Friday working days; Sat/Sun off; half-open [start, finish) working-day slots."
+      },
+      {
+        "calendarId": "cal-continuous",
+        "name": "Continuous 7-Day Operation (Golden / Explicit Shift)",
+        "calendarVersion": 1,
+        "timezone": "Asia/Kolkata",
+        "workingWeekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "hoursPerDay": 8.0,
+        "workStartHour": 8,
+        "templateKind": "continuous",
+        "holidays": [],
+        "exceptions": [],
+        "assumptions": "7-day continuous operation when explicitly authorized; half-open intervals."
+      }
+    ],
+    "productivityRecords": [],
+    "resources": [
+      {
+        "resourceId": "res-masonry-crew",
+        "name": "Masonry Crew (1 Mason + 2 Helpers)",
+        "kind": "labour_crew",
+        "unit": "crew",
+        "maxUnitsPerDay": 2.0,
+        "calendarId": "cal-mon-sat",
+        "notes": ""
+      },
+      {
+        "resourceId": "res-rcc-crew",
+        "name": "RCC Structural Crew",
+        "kind": "labour_crew",
+        "unit": "crew",
+        "maxUnitsPerDay": 2.0,
+        "calendarId": "cal-mon-sat",
+        "notes": ""
+      },
+      {
+        "resourceId": "res-carpenter-crew",
+        "name": "Door & Window Carpentry Crew",
+        "kind": "labour_crew",
+        "unit": "crew",
+        "maxUnitsPerDay": 2.0,
+        "calendarId": "cal-mon-sat",
+        "notes": ""
+      },
+      {
+        "resourceId": "res-finish-crew",
+        "name": "Plaster & Tile Finishing Crew",
+        "kind": "labour_crew",
+        "unit": "crew",
+        "maxUnitsPerDay": 2.0,
+        "calendarId": "cal-mon-sat",
+        "notes": ""
+      },
+      {
+        "resourceId": "res-paint-crew",
+        "name": "Painting Crew",
+        "kind": "labour_crew",
+        "unit": "crew",
+        "maxUnitsPerDay": 2.0,
+        "calendarId": "cal-mon-sat",
+        "notes": ""
+      }
+    ],
+    "resourceAssignments": [
+      {
+        "assignmentId": "asg-act-lvl-g-columns-res-rcc-crew",
+        "activityId": "act-lvl-g-columns",
+        "resourceId": "res-rcc-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-g-slab-beam-res-rcc-crew",
+        "activityId": "act-lvl-g-slab-beam",
+        "resourceId": "res-rcc-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-g-masonry-res-masonry-crew",
+        "activityId": "act-lvl-g-masonry",
+        "resourceId": "res-masonry-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-g-openings-res-carpenter-crew",
+        "activityId": "act-lvl-g-openings",
+        "resourceId": "res-carpenter-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-g-plaster-res-finish-crew",
+        "activityId": "act-lvl-g-plaster",
+        "resourceId": "res-finish-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-g-flooring-res-finish-crew",
+        "activityId": "act-lvl-g-flooring",
+        "resourceId": "res-finish-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-g-painting-res-paint-crew",
+        "activityId": "act-lvl-g-painting",
+        "resourceId": "res-paint-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-1-columns-res-rcc-crew",
+        "activityId": "act-lvl-1-columns",
+        "resourceId": "res-rcc-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-1-slab-beam-res-rcc-crew",
+        "activityId": "act-lvl-1-slab-beam",
+        "resourceId": "res-rcc-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-1-masonry-res-masonry-crew",
+        "activityId": "act-lvl-1-masonry",
+        "resourceId": "res-masonry-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-1-openings-res-carpenter-crew",
+        "activityId": "act-lvl-1-openings",
+        "resourceId": "res-carpenter-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-1-plaster-res-finish-crew",
+        "activityId": "act-lvl-1-plaster",
+        "resourceId": "res-finish-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-1-flooring-res-finish-crew",
+        "activityId": "act-lvl-1-flooring",
+        "resourceId": "res-finish-crew",
+        "unitsPerDay": 1.0
+      },
+      {
+        "assignmentId": "asg-act-lvl-1-painting-res-paint-crew",
+        "activityId": "act-lvl-1-painting",
+        "resourceId": "res-paint-crew",
+        "unitsPerDay": 1.0
+      }
+    ],
+    "costAllocations": [
+      {
+        "allocationId": "alc-act-lvl-g-columns-boq-0004-con-col-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-columns",
+        "boqItemId": "boq-0004-con-col-lvl-g-01",
+        "itemCode": "CON-COL-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 0.2754,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "1707.48",
+        "allocatedAmountPaise": 170748,
+        "assumptions": "Auto-allocated 100% from BOQ line CON-COL-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-slab-beam-boq-0003-con-slb-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-slab-beam",
+        "boqItemId": "boq-0003-con-slb-lvl-g-01",
+        "itemCode": "CON-SLB-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 3.672,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "22766.40",
+        "allocatedAmountPaise": 2276640,
+        "assumptions": "Auto-allocated 100% from BOQ line CON-SLB-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-masonry-boq-0001-mas-lvl-g-230-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-masonry",
+        "boqItemId": "boq-0001-mas-lvl-g-230-01",
+        "itemCode": "MAS-LVL-G-230-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 14.0336,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "91218.40",
+        "allocatedAmountPaise": 9121840,
+        "assumptions": "Auto-allocated 100% from BOQ line MAS-LVL-G-230-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-openings-boq-0005-dor-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-openings",
+        "boqItemId": "boq-0005-dor-lvl-g-01",
+        "itemCode": "DOR-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 1.0,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "14500.00",
+        "allocatedAmountPaise": 1450000,
+        "assumptions": "Auto-allocated 100% from BOQ line DOR-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-openings-boq-0006-dora-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-openings",
+        "boqItemId": "boq-0006-dora-lvl-g-01",
+        "itemCode": "DORA-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 1.89,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "9072.00",
+        "allocatedAmountPaise": 907200,
+        "assumptions": "Auto-allocated 100% from BOQ line DORA-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-plaster-boq-0010-pls-int-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-plaster",
+        "boqItemId": "boq-0010-pls-int-lvl-g-01",
+        "itemCode": "PLS-INT-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 59.8533,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "19153.06",
+        "allocatedAmountPaise": 1915306,
+        "assumptions": "Auto-allocated 100% from BOQ line PLS-INT-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-plaster-boq-0011-pls-ext-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-plaster",
+        "boqItemId": "boq-0011-pls-ext-lvl-g-01",
+        "itemCode": "PLS-EXT-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 59.8533,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "19153.06",
+        "allocatedAmountPaise": 1915306,
+        "assumptions": "Auto-allocated 100% from BOQ line PLS-EXT-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-plaster-boq-0012-pls-clg-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-plaster",
+        "boqItemId": "boq-0012-pls-clg-lvl-g-01",
+        "itemCode": "PLS-CLG-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 22.4055,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "7169.76",
+        "allocatedAmountPaise": 716976,
+        "assumptions": "Auto-allocated 100% from BOQ line PLS-CLG-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-flooring-boq-0007-flr-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-flooring",
+        "boqItemId": "boq-0007-flr-lvl-g-01",
+        "itemCode": "FLR-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 23.2756,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "26766.94",
+        "allocatedAmountPaise": 2676694,
+        "assumptions": "Auto-allocated 100% from BOQ line FLR-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-flooring-boq-0009-skt-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-flooring",
+        "boqItemId": "boq-0009-skt-lvl-g-01",
+        "itemCode": "SKT-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 19.4526,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "3501.47",
+        "allocatedAmountPaise": 350147,
+        "assumptions": "Auto-allocated 100% from BOQ line SKT-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-g-painting-boq-0013-pnt-area-lvl-g-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-g-painting",
+        "boqItemId": "boq-0013-pnt-area-lvl-g-01",
+        "itemCode": "PNT-AREA-LVL-G-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 144.8715,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "30423.02",
+        "allocatedAmountPaise": 3042302,
+        "assumptions": "Auto-allocated 100% from BOQ line PNT-AREA-LVL-G-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-columns-boq-0018-con-col-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-columns",
+        "boqItemId": "boq-0018-con-col-lvl-1-01",
+        "itemCode": "CON-COL-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 0.2754,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "1707.48",
+        "allocatedAmountPaise": 170748,
+        "assumptions": "Auto-allocated 100% from BOQ line CON-COL-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-slab-beam-boq-0017-con-slb-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-slab-beam",
+        "boqItemId": "boq-0017-con-slb-lvl-1-01",
+        "itemCode": "CON-SLB-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 3.672,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "22766.40",
+        "allocatedAmountPaise": 2276640,
+        "assumptions": "Auto-allocated 100% from BOQ line CON-SLB-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-masonry-boq-0015-mas-lvl-1-230-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-masonry",
+        "boqItemId": "boq-0015-mas-lvl-1-230-01",
+        "itemCode": "MAS-LVL-1-230-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 14.0336,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "91218.40",
+        "allocatedAmountPaise": 9121840,
+        "assumptions": "Auto-allocated 100% from BOQ line MAS-LVL-1-230-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-openings-boq-0019-dor-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-openings",
+        "boqItemId": "boq-0019-dor-lvl-1-01",
+        "itemCode": "DOR-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 1.0,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "14500.00",
+        "allocatedAmountPaise": 1450000,
+        "assumptions": "Auto-allocated 100% from BOQ line DOR-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-openings-boq-0020-dora-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-openings",
+        "boqItemId": "boq-0020-dora-lvl-1-01",
+        "itemCode": "DORA-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 1.89,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "9072.00",
+        "allocatedAmountPaise": 907200,
+        "assumptions": "Auto-allocated 100% from BOQ line DORA-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-plaster-boq-0024-pls-int-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-plaster",
+        "boqItemId": "boq-0024-pls-int-lvl-1-01",
+        "itemCode": "PLS-INT-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 59.8533,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "19153.06",
+        "allocatedAmountPaise": 1915306,
+        "assumptions": "Auto-allocated 100% from BOQ line PLS-INT-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-plaster-boq-0025-pls-ext-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-plaster",
+        "boqItemId": "boq-0025-pls-ext-lvl-1-01",
+        "itemCode": "PLS-EXT-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 59.8533,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "19153.06",
+        "allocatedAmountPaise": 1915306,
+        "assumptions": "Auto-allocated 100% from BOQ line PLS-EXT-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-plaster-boq-0026-pls-clg-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-plaster",
+        "boqItemId": "boq-0026-pls-clg-lvl-1-01",
+        "itemCode": "PLS-CLG-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 22.4055,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "7169.76",
+        "allocatedAmountPaise": 716976,
+        "assumptions": "Auto-allocated 100% from BOQ line PLS-CLG-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-flooring-boq-0021-flr-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-flooring",
+        "boqItemId": "boq-0021-flr-lvl-1-01",
+        "itemCode": "FLR-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 23.2756,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "26766.94",
+        "allocatedAmountPaise": 2676694,
+        "assumptions": "Auto-allocated 100% from BOQ line FLR-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-flooring-boq-0023-skt-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-flooring",
+        "boqItemId": "boq-0023-skt-lvl-1-01",
+        "itemCode": "SKT-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 19.4526,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "3501.47",
+        "allocatedAmountPaise": 350147,
+        "assumptions": "Auto-allocated 100% from BOQ line SKT-LVL-1-01."
+      },
+      {
+        "allocationId": "alc-act-lvl-1-painting-boq-0027-pnt-area-lvl-1-01",
+        "scheduleId": "golden-p4-sched",
+        "estimateVersionId": "b3ee07d4-141f-465a-8bec-622a5eaf9f64",
+        "activityId": "act-lvl-1-painting",
+        "boqItemId": "boq-0027-pnt-area-lvl-1-01",
+        "itemCode": "PNT-AREA-LVL-1-01",
+        "allocationMethod": "quantity",
+        "allocatedQuantity": 144.8715,
+        "allocationPercentage": 100.0,
+        "allocatedAmountInr": "30423.02",
+        "allocatedAmountPaise": 3042302,
+        "assumptions": "Auto-allocated 100% from BOQ line PNT-AREA-LVL-1-01."
+      }
+    ],
+    "progressRecords": [
+      {
+        "progressId": "prg-g1",
+        "activityId": "act-lvl-g-masonry",
+        "statusDate": "2026-03-20",
+        "actualStart": "2026-03-17",
+        "actualFinish": null,
+        "physicalPercentComplete": 50.0,
+        "actualQuantity": null,
+        "remainingDurationDays": null,
+        "actualCostInr": "40000.00",
+        "actualCostPaise": 4000000,
+        "status": "in_progress",
+        "notes": "",
+        "source": "Site Engineer Entry",
+        "recordedBy": "dev-architect",
+        "recordedAt": "2026-12-11T07:37:42.415330Z"
+      }
+    ],
+    "paymentTerms": {
+      "perspective": "owner",
+      "configured": false,
+      "advancePct": 0.0,
+      "billingIntervalDays": 30,
+      "paymentLagDays": 15,
+      "retentionPct": 5.0,
+      "retentionReleaseAtEnd": true
+    },
+    "createdAt": "2026-12-11T07:37:42.415330Z",
+    "updatedAt": "2026-12-11T07:37:42.415330Z",
+    "engineVersion": "4.0.0",
+    "assumptions": [
+      "Preliminary planning schedule only \u2014 NOT resource-leveled unless explicitly run.",
+      "Demonstration productivity rates are illustrative only and require regional engineering review."
+    ]
+  },
+  "expected": {
+    "calculatedFinishDate": "2026-04-21",
+    "totalWorkingDurationDays": 43.0,
+    "criticalPath": [
+      "act-start-ms",
+      "act-tpl-site",
+      "act-tpl-excavation",
+      "act-lvl-g-columns",
+      "act-lvl-g-slab-beam",
+      "act-lvl-1-columns",
+      "act-lvl-1-slab-beam",
+      "act-lvl-1-masonry",
+      "act-lvl-1-openings",
+      "act-lvl-1-plaster",
+      "act-lvl-1-flooring",
+      "act-lvl-1-painting",
+      "act-final-inspection",
+      "act-handover-ms"
+    ],
+    "allocatedBudgetPaise": 49086318,
+    "unallocatedBudgetPaise": 24503399,
+    "evmStatusDate": "2026-03-20",
+    "evInr": "45609.20",
+    "acInr": "40000.00",
+    "simQueryDate": "2026-03-20",
+    "groundWallStateOn20260320": "in_progress"
+  }
+}

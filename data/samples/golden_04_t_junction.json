@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "projectId": "22222222-2222-4222-8222-222222222204",
+  "createdAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-10T12:00:00Z",
+  "metadata": {
+    "name": "Golden 04 - T-Junction Wall Layout",
+    "description": "Outer 6x4m box with interior T-junction partition from (3,0) to (3,4) splitting into two 3x4m (12 sqm) rooms.",
+    "buildingType": "residential",
+    "clientName": "Golden",
+    "author": "BuildMind QA"
+  },
+  "units": { "internalLengthUnit": "m", "lengthDisplayUnit": "m", "areaDisplayUnit": "sqm", "volumeDisplayUnit": "cum" },
+  "region": { "country": "India", "state": "Maharashtra", "city": "Kolhapur", "currency": "INR", "timezone": "Asia/Kolkata" },
+  "site": { "plotWidthM": 10.0, "plotDepthM": 10.0, "northAngleDeg": 0.0, "coordinateSystem": "local_cartesian_meters" },
+  "levels": [{ "id": "level-ground", "name": "Ground Floor", "elevationM": 0.0, "floorToFloorHeightM": 3.0, "orderIndex": 0 }],
+  "materials": [
+    { "id": "mat-brick-masonry", "name": "Brick 230mm", "category": "masonry", "defaultThicknessM": 0.23, "metadata": {} },
+    { "id": "mat-aac-block", "name": "AAC 150mm", "category": "masonry", "defaultThicknessM": 0.15, "metadata": {} }
+  ],
+  "elements": {
+    "walls": [
+      { "id": "w-south", "type": "wall", "levelId": "level-ground", "start": { "x": 0.0, "y": 0.0 }, "end": { "x": 6.0, "y": 0.0 }, "thicknessM": 0.23, "heightM": 3.0, "materialId": "mat-brick-masonry", "isExternal": true, "locked": false, "metadata": {} },
+      { "id": "w-east", "type": "wall", "levelId": "level-ground", "start": { "x": 6.0, "y": 0.0 }, "end": { "x": 6.0, "y": 4.0 }, "thicknessM": 0.23, "heightM": 3.0, "materialId": "mat-brick-masonry", "isExternal": true, "locked": false, "metadata": {} },
+      { "id": "w-north", "type": "wall", "levelId": "level-ground", "start": { "x": 6.0, "y": 4.0 }, "end": { "x": 0.0, "y": 4.0 }, "thicknessM": 0.23, "heightM": 3.0, "materialId": "mat-brick-masonry", "isExternal": true, "locked": false, "metadata": {} },
+      { "id": "w-west", "type": "wall", "levelId": "level-ground", "start": { "x": 0.0, "y": 4.0 }, "end": { "x": 0.0, "y": 0.0 }, "thicknessM": 0.23, "heightM": 3.0, "materialId": "mat-brick-masonry", "isExternal": true, "locked": false, "metadata": {} },
+      { "id": "w-t-mid", "type": "wall", "levelId": "level-ground", "start": { "x": 3.0, "y": 0.0 }, "end": { "x": 3.0, "y": 4.0 }, "thicknessM": 0.15, "heightM": 3.0, "materialId": "mat-aac-block", "isExternal": false, "locked": false, "metadata": {} }
+    ],
+    "openings": [], "rooms": [], "columns": [], "beams": [], "slabs": [], "stairs": [], "roofs": [], "dimensions": [], "annotations": [], "draftingEntities": []
+  },
+  "planningParams": { "targetBudgetInrPaise": null, "estimateScenario": "standard" },
+  "extensions": {}
+}

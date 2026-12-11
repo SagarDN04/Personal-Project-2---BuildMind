@@ -1,0 +1,7 @@
+# Architecture Decision Records
+
+- **ADR-001 to ADR-014**: Retained from Phases 0–3 (Pydantic/JSON Schema/Zod contracts, transactional `CommandBus`, persistent Undo/Redo, Shapely `STRtree` joins, deterministic 3D wall segmentation, `Column > Slab > Beam` concrete ownership, Decimal/paise costing, lazy route-splitting).
+- **ADR-015 (Phase 4 — Custom SVG Gantt & Network Diagram vs Commercial Widgets)**: Built a custom zero-license SVG/HTML dual-pane Gantt Chart and topological CPM Network Diagram ([InteractiveGanttAndNetwork.tsx](file:///C:/Sagar/Personal%20Project%202/BuildMind/apps/web/src/components/InteractiveGanttAndNetwork.tsx)), avoiding commercial Gantt licensing restrictions and keeping Vite chunks lean (`GanttWorkspacePage` `16.54 kB`).
+- **ADR-016 (Phase 4 — Precomputed O(1) Working Calendar LUT)**: Implemented `@lru_cache` working-date lookup tables (`_build_working_lut` in `calendars.py`) mapping half-open `[start, finish)` working offsets to `Asia/Kolkata` calendar dates in O(1), reducing 1,000-activity CPM runtime from `9,856 ms` to `35.73 ms` while preserving mixed-calendar date bridges (`Mon-Fri` → `Mon-Sat`).
+- **ADR-017 (Phase 4 — Mesh Reuse for 4D Simulation & Separate Planning Domain)**: Keep `PlanningSchedule` isolated in `planning_schedules` / immutable `schedule_versions` without mutating canonical BIM geometry, and tint existing Three.js meshes in place (`resolveSimMaterial`) rather than regenerating `BufferGeometry` during playback.
+

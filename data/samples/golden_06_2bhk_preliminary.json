@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "projectId": "22222222-2222-4222-8222-222222222206",
+  "createdAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-10T12:00:00Z",
+  "metadata": {
+    "name": "Golden 06 - Preliminary 2BHK Floor Plan (9m x 8m)",
+    "description": "Subdivided 9x8m (72 sqm centerline) into 5 rooms: Living (20 sqm), Kitchen (12 sqm), Bedroom 1 (16 sqm), Bedroom 2 (16 sqm), Bath (8 sqm).",
+    "buildingType": "residential",
+    "clientName": "Golden",
+    "author": "BuildMind QA"
+  },
+  "units": { "internalLengthUnit": "m", "lengthDisplayUnit": "m", "areaDisplayUnit": "sqm", "volumeDisplayUnit": "cum" },
+  "region": { "country": "India", "state": "Maharashtra", "city": "Kolhapur", "currency": "INR", "timezone": "Asia/Kolkata" },
+  "site": { "plotWidthM": 10.0, "plotDepthM": 12.0, "northAngleDeg": 0.0, "coordinateSystem": "local_cartesian_meters" },
+  "levels": [{ "id": "level-ground", "name": "Ground Floor", "elevationM": 0.0, "floorToFloorHeightM": 3.0, "orderIndex": 0 }],
+  "materials": [
+    { "id": "mat-brick-masonry", "name": "Brick 230mm", "category": "masonry", "defaultThicknessM": 0.23, "metadata": {} },
+    { "id": "mat-aac-block", "name": "AAC 115mm", "category": "masonry", "defaultThicknessM": 0.115, "metadata": {} }
+  ],
+  "elements": {
+    "walls": [
+      { "id": "w-ext-s", "type": "wall", "levelId": "level-ground", "start": { "x": 0.0, "y": 0.0 }, "end": { "x": 9.0, "y": 0.0 }, "thicknessM": 0.23, "heightM": 3.0, "materialId": "mat-brick-masonry", "isExternal": true, "locked": false, "metadata": {} },
+      { "id": "w-ext-e", "type": "wall", "levelId": "level-ground", "start": { "x": 9.0, "y": 0.0 }, "end": { "x": 9.0, "y": 8.0 }, "thicknessM": 0.23, "heightM": 3.0, "materialId": "mat-brick-masonry", "isExternal": true, "locked": false, "metadata": {} },
+      { "id": "w-ext-n", "type": "wall", "levelId": "level-ground", "start": { "x": 9.0, "y": 8.0 }, "end": { "x": 0.0, "y": 8.0 }, "thicknessM": 0.23, "heightM": 3.0, "materialId": "mat-brick-masonry", "isExternal": true, "locked": false, "metadata": {} },
+      { "id": "w-ext-w", "type": "wall", "levelId": "level-ground", "start": { "x": 0.0, "y": 8.0 }, "end": { "x": 0.0, "y": 0.0 }, "thicknessM": 0.23, "heightM": 3.0, "materialId": "mat-brick-masonry", "isExternal": true, "locked": false, "metadata": {} },
+      { "id": "w-int-h", "type": "wall", "levelId": "level-ground", "start": { "x": 0.0, "y": 4.0 }, "end": { "x": 9.0, "y": 4.0 }, "thicknessM": 0.115, "heightM": 3.0, "materialId": "mat-aac-block", "isExternal": false, "locked": false, "metadata": {} },
+      { "id": "w-int-v1", "type": "wall", "levelId": "level-ground", "start": { "x": 5.0, "y": 0.0 }, "end": { "x": 5.0, "y": 4.0 }, "thicknessM": 0.115, "heightM": 3.0, "materialId": "mat-aac-block", "isExternal": false, "locked": false, "metadata": {} },
+      { "id": "w-int-v2", "type": "wall", "levelId": "level-ground", "start": { "x": 4.0, "y": 4.0 }, "end": { "x": 4.0, "y": 8.0 }, "thicknessM": 0.115, "heightM": 3.0, "materialId": "mat-aac-block", "isExternal": false, "locked": false, "metadata": {} },
+      { "id": "w-int-v3", "type": "wall", "levelId": "level-ground", "start": { "x": 6.0, "y": 4.0 }, "end": { "x": 6.0, "y": 8.0 }, "thicknessM": 0.115, "heightM": 3.0, "materialId": "mat-aac-block", "isExternal": false, "locked": false, "metadata": {} }
+    ],
+    "openings": [], "rooms": [], "columns": [], "beams": [], "slabs": [], "stairs": [], "roofs": [], "dimensions": [], "annotations": [], "draftingEntities": []
+  },
+  "planningParams": { "targetBudgetInrPaise": null, "estimateScenario": "standard" },
+  "extensions": {}
+}

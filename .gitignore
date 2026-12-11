@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+apps/api/.env
+
+# Local temp / test artifacts
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.db
+*.sqlite
+*.sqlite3
+*.log
+tmp/

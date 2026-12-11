@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "9.9.9",
+  "revision": -1,
+  "projectId": "not-a-uuid",
+  "createdAt": "2026-12-10T10:00:00Z",
+  "updatedAt": "2026-12-10T10:00:00Z",
+  "unexpectedExtraField": true,
+  "metadata": {
+    "name": ""
+  },
+  "levels": [],
+  "elements": {
+    "walls": [],
+    "openings": []
+  }
+}

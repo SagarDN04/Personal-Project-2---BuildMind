@@ -1,0 +1,551 @@
+{
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "projectId": "22222222-2222-4222-8222-222222222011",
+  "createdAt": "2026-12-10T12:00:00+00:00",
+  "updatedAt": "2026-12-10T12:00:00+00:00",
+  "metadata": {
+    "name": "P2 Golden 11 2BHK Kolhapur BIM",
+    "description": "Preliminary 2BHK floor plan with doors, windows, slab, columns, beams.",
+    "buildingType": "residential",
+    "clientName": "BuildMind QA",
+    "author": "BuildMind Phase 2"
+  },
+  "units": {
+    "internalLengthUnit": "m",
+    "lengthDisplayUnit": "m",
+    "areaDisplayUnit": "sqm",
+    "volumeDisplayUnit": "cum"
+  },
+  "region": {
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Kolhapur",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata"
+  },
+  "site": {
+    "plotWidthM": 12.0,
+    "plotDepthM": 15.0,
+    "northAngleDeg": 0.0,
+    "coordinateSystem": "local_cartesian_meters"
+  },
+  "levels": [
+    {
+      "id": "level-ground",
+      "name": "Ground Floor",
+      "elevationM": 0.0,
+      "floorToFloorHeightM": 3.0,
+      "orderIndex": 0
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-brick-masonry",
+      "name": "Burnt Clay Brick Masonry (230 mm)",
+      "category": "masonry",
+      "defaultThicknessM": 0.23,
+      "colorHex": "#b45309",
+      "roughness": 0.88,
+      "metalness": 0.02,
+      "opacity": 1.0,
+      "textureHint": "brick",
+      "metadata": {}
+    },
+    {
+      "id": "mat-aac-block",
+      "name": "AAC Block Masonry (150 mm)",
+      "category": "masonry",
+      "defaultThicknessM": 0.15,
+      "colorHex": "#cbd5e1",
+      "roughness": 0.85,
+      "metalness": 0.02,
+      "opacity": 1.0,
+      "textureHint": "aac",
+      "metadata": {}
+    },
+    {
+      "id": "mat-rcc-m25",
+      "name": "Reinforced Cement Concrete M25",
+      "category": "concrete",
+      "defaultThicknessM": null,
+      "colorHex": "#94a3b8",
+      "roughness": 0.8,
+      "metalness": 0.05,
+      "opacity": 1.0,
+      "textureHint": "concrete",
+      "metadata": {}
+    },
+    {
+      "id": "mat-cement-plaster",
+      "name": "Cement Plaster Finish",
+      "category": "finish",
+      "defaultThicknessM": null,
+      "colorHex": "#e2e8f0",
+      "roughness": 0.75,
+      "metalness": 0.02,
+      "opacity": 1.0,
+      "textureHint": "plaster",
+      "metadata": {}
+    },
+    {
+      "id": "mat-timber-door",
+      "name": "Seasoned Teak / Flush Timber Door",
+      "category": "timber",
+      "defaultThicknessM": null,
+      "colorHex": "#92400e",
+      "roughness": 0.6,
+      "metalness": 0.05,
+      "opacity": 1.0,
+      "textureHint": "timber",
+      "metadata": {}
+    },
+    {
+      "id": "mat-upvc-window",
+      "name": "uPVC Glazed Window",
+      "category": "glazing",
+      "defaultThicknessM": null,
+      "colorHex": "#38bdf8",
+      "roughness": 0.15,
+      "metalness": 0.1,
+      "opacity": 0.45,
+      "textureHint": "glass",
+      "metadata": {}
+    },
+    {
+      "id": "mat-structural-steel",
+      "name": "Structural Steel Section",
+      "category": "metal",
+      "defaultThicknessM": null,
+      "colorHex": "#475569",
+      "roughness": 0.35,
+      "metalness": 0.85,
+      "opacity": 1.0,
+      "textureHint": "steel",
+      "metadata": {}
+    },
+    {
+      "id": "mat-ceramic-tile",
+      "name": "Vitrified / Ceramic Floor Tile",
+      "category": "finish",
+      "defaultThicknessM": null,
+      "colorHex": "#f1f5f9",
+      "roughness": 0.3,
+      "metalness": 0.05,
+      "opacity": 1.0,
+      "textureHint": "tile",
+      "metadata": {}
+    },
+    {
+      "id": "mat-kota-stone",
+      "name": "Polished Kota / Shahabad Stone",
+      "category": "stone",
+      "defaultThicknessM": null,
+      "colorHex": "#64748b",
+      "roughness": 0.55,
+      "metalness": 0.05,
+      "opacity": 1.0,
+      "textureHint": "stone",
+      "metadata": {}
+    }
+  ],
+  "elements": {
+    "walls": [
+      {
+        "id": "ext-s",
+        "type": "wall",
+        "levelId": "level-ground",
+        "start": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "end": {
+          "x": 9.0,
+          "y": 0.0
+        },
+        "thicknessM": 0.23,
+        "heightM": 3.0,
+        "materialId": "mat-brick-masonry",
+        "isExternal": true,
+        "locked": false,
+        "metadata": {}
+      },
+      {
+        "id": "ext-e",
+        "type": "wall",
+        "levelId": "level-ground",
+        "start": {
+          "x": 9.0,
+          "y": 0.0
+        },
+        "end": {
+          "x": 9.0,
+          "y": 8.0
+        },
+        "thicknessM": 0.23,
+        "heightM": 3.0,
+        "materialId": "mat-brick-masonry",
+        "isExternal": true,
+        "locked": false,
+        "metadata": {}
+      },
+      {
+        "id": "ext-n",
+        "type": "wall",
+        "levelId": "level-ground",
+        "start": {
+          "x": 9.0,
+          "y": 8.0
+        },
+        "end": {
+          "x": 0.0,
+          "y": 8.0
+        },
+        "thicknessM": 0.23,
+        "heightM": 3.0,
+        "materialId": "mat-brick-masonry",
+        "isExternal": true,
+        "locked": false,
+        "metadata": {}
+      },
+      {
+        "id": "ext-w",
+        "type": "wall",
+        "levelId": "level-ground",
+        "start": {
+          "x": 0.0,
+          "y": 8.0
+        },
+        "end": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "thicknessM": 0.23,
+        "heightM": 3.0,
+        "materialId": "mat-brick-masonry",
+        "isExternal": true,
+        "locked": false,
+        "metadata": {}
+      },
+      {
+        "id": "int-mid-v",
+        "type": "wall",
+        "levelId": "level-ground",
+        "start": {
+          "x": 4.5,
+          "y": 0.0
+        },
+        "end": {
+          "x": 4.5,
+          "y": 8.0
+        },
+        "thicknessM": 0.115,
+        "heightM": 3.0,
+        "materialId": "mat-brick-masonry",
+        "isExternal": false,
+        "locked": false,
+        "metadata": {}
+      },
+      {
+        "id": "int-left-h",
+        "type": "wall",
+        "levelId": "level-ground",
+        "start": {
+          "x": 0.0,
+          "y": 4.0
+        },
+        "end": {
+          "x": 4.5,
+          "y": 4.0
+        },
+        "thicknessM": 0.115,
+        "heightM": 3.0,
+        "materialId": "mat-brick-masonry",
+        "isExternal": false,
+        "locked": false,
+        "metadata": {}
+      },
+      {
+        "id": "int-right-h",
+        "type": "wall",
+        "levelId": "level-ground",
+        "start": {
+          "x": 4.5,
+          "y": 4.0
+        },
+        "end": {
+          "x": 9.0,
+          "y": 4.0
+        },
+        "thicknessM": 0.115,
+        "heightM": 3.0,
+        "materialId": "mat-brick-masonry",
+        "isExternal": false,
+        "locked": false,
+        "metadata": {}
+      },
+      {
+        "id": "int-bath-v",
+        "type": "wall",
+        "levelId": "level-ground",
+        "start": {
+          "x": 6.5,
+          "y": 4.0
+        },
+        "end": {
+          "x": 6.5,
+          "y": 8.0
+        },
+        "thicknessM": 0.115,
+        "heightM": 3.0,
+        "materialId": "mat-brick-masonry",
+        "isExternal": false,
+        "locked": false,
+        "metadata": {}
+      }
+    ],
+    "openings": [
+      {
+        "id": "d-main",
+        "type": "door",
+        "levelId": "level-ground",
+        "hostWallId": "ext-s",
+        "offsetAlongWallM": 1.5,
+        "widthM": 1.0,
+        "heightM": 2.1,
+        "sillHeightM": 0.0,
+        "swingDirection": "left_in",
+        "leafCount": 1,
+        "frameThicknessM": 0.05,
+        "materialId": "mat-timber-door",
+        "metadata": {}
+      },
+      {
+        "id": "d-bed1",
+        "type": "door",
+        "levelId": "level-ground",
+        "hostWallId": "int-left-h",
+        "offsetAlongWallM": 1.0,
+        "widthM": 0.9,
+        "heightM": 2.1,
+        "sillHeightM": 0.0,
+        "swingDirection": "left_in",
+        "leafCount": 1,
+        "frameThicknessM": 0.05,
+        "materialId": "mat-timber-door",
+        "metadata": {}
+      },
+      {
+        "id": "d-bed2",
+        "type": "door",
+        "levelId": "level-ground",
+        "hostWallId": "int-right-h",
+        "offsetAlongWallM": 0.8,
+        "widthM": 0.9,
+        "heightM": 2.1,
+        "sillHeightM": 0.0,
+        "swingDirection": "right_in",
+        "leafCount": 1,
+        "frameThicknessM": 0.05,
+        "materialId": "mat-timber-door",
+        "metadata": {}
+      },
+      {
+        "id": "w-liv",
+        "type": "window",
+        "levelId": "level-ground",
+        "hostWallId": "ext-w",
+        "offsetAlongWallM": 1.2,
+        "widthM": 1.5,
+        "heightM": 1.2,
+        "sillHeightM": 0.9,
+        "swingDirection": "none",
+        "leafCount": 1,
+        "frameThicknessM": 0.05,
+        "materialId": "mat-upvc-window",
+        "metadata": {}
+      },
+      {
+        "id": "w-kit",
+        "type": "window",
+        "levelId": "level-ground",
+        "hostWallId": "ext-e",
+        "offsetAlongWallM": 1.2,
+        "widthM": 1.2,
+        "heightM": 1.2,
+        "sillHeightM": 0.9,
+        "swingDirection": "none",
+        "leafCount": 1,
+        "frameThicknessM": 0.05,
+        "materialId": "mat-upvc-window",
+        "metadata": {}
+      }
+    ],
+    "rooms": [],
+    "columns": [
+      {
+        "id": "c-1",
+        "type": "column",
+        "levelId": "level-ground",
+        "position": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "shape": "rectangular",
+        "widthM": 0.23,
+        "depthM": 0.3,
+        "diameterM": null,
+        "heightM": 3.0,
+        "rotationDeg": 0.0,
+        "materialId": "mat-rcc-m25",
+        "metadata": {}
+      },
+      {
+        "id": "c-2",
+        "type": "column",
+        "levelId": "level-ground",
+        "position": {
+          "x": 4.5,
+          "y": 0.0
+        },
+        "shape": "rectangular",
+        "widthM": 0.23,
+        "depthM": 0.3,
+        "diameterM": null,
+        "heightM": 3.0,
+        "rotationDeg": 0.0,
+        "materialId": "mat-rcc-m25",
+        "metadata": {}
+      },
+      {
+        "id": "c-3",
+        "type": "column",
+        "levelId": "level-ground",
+        "position": {
+          "x": 9.0,
+          "y": 0.0
+        },
+        "shape": "rectangular",
+        "widthM": 0.23,
+        "depthM": 0.3,
+        "diameterM": null,
+        "heightM": 3.0,
+        "rotationDeg": 0.0,
+        "materialId": "mat-rcc-m25",
+        "metadata": {}
+      },
+      {
+        "id": "c-4",
+        "type": "column",
+        "levelId": "level-ground",
+        "position": {
+          "x": 0.0,
+          "y": 8.0
+        },
+        "shape": "rectangular",
+        "widthM": 0.23,
+        "depthM": 0.3,
+        "diameterM": null,
+        "heightM": 3.0,
+        "rotationDeg": 0.0,
+        "materialId": "mat-rcc-m25",
+        "metadata": {}
+      },
+      {
+        "id": "c-5",
+        "type": "column",
+        "levelId": "level-ground",
+        "position": {
+          "x": 4.5,
+          "y": 8.0
+        },
+        "shape": "rectangular",
+        "widthM": 0.23,
+        "depthM": 0.3,
+        "diameterM": null,
+        "heightM": 3.0,
+        "rotationDeg": 0.0,
+        "materialId": "mat-rcc-m25",
+        "metadata": {}
+      },
+      {
+        "id": "c-6",
+        "type": "column",
+        "levelId": "level-ground",
+        "position": {
+          "x": 9.0,
+          "y": 8.0
+        },
+        "shape": "rectangular",
+        "widthM": 0.23,
+        "depthM": 0.3,
+        "diameterM": null,
+        "heightM": 3.0,
+        "rotationDeg": 0.0,
+        "materialId": "mat-rcc-m25",
+        "metadata": {}
+      }
+    ],
+    "beams": [
+      {
+        "id": "b-ridge",
+        "type": "beam",
+        "levelId": "level-ground",
+        "start": {
+          "x": 4.5,
+          "y": 0.0
+        },
+        "end": {
+          "x": 4.5,
+          "y": 8.0
+        },
+        "widthM": 0.23,
+        "depthM": 0.45,
+        "elevationM": 3.0,
+        "materialId": "mat-rcc-m25",
+        "metadata": {}
+      }
+    ],
+    "slabs": [
+      {
+        "id": "slab-2bhk",
+        "type": "slab",
+        "levelId": "level-ground",
+        "polygon": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 9,
+            "y": 0
+          },
+          {
+            "x": 9,
+            "y": 8
+          },
+          {
+            "x": 0,
+            "y": 8
+          }
+        ],
+        "thicknessM": 0.15,
+        "elevationOffsetM": 0.0,
+        "materialId": "mat-rcc-m25",
+        "source": "room_derived",
+        "associatedRoomId": null,
+        "metadata": {}
+      }
+    ],
+    "stairs": [],
+    "roofs": [],
+    "dimensions": [],
+    "annotations": [],
+    "draftingEntities": []
+  },
+  "planningParams": {
+    "targetBudgetInrPaise": null,
+    "estimateScenario": "standard"
+  },
+  "extensions": {}
+}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "1.0.0",
+  "revision": 1,
+  "projectId": "22222222-2222-4222-8222-222222222902",
+  "createdAt": "2026-12-10T12:00:00+00:00",
+  "updatedAt": "2026-12-10T12:00:00+00:00",
+  "metadata": {
+    "name": "Invalid Stair Riser",
+    "description": "Intentional steep stair riser failure.",
+    "buildingType": "residential",
+    "clientName": "BuildMind QA",
+    "author": "BuildMind Phase 2"
+  },
+  "units": {
+    "internalLengthUnit": "m",
+    "lengthDisplayUnit": "m",
+    "areaDisplayUnit": "sqm",
+    "volumeDisplayUnit": "cum"
+  },
+  "region": {
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Kolhapur",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata"
+  },
+  "site": {
+    "plotWidthM": 12.0,
+    "plotDepthM": 15.0,
+    "northAngleDeg": 0.0,
+    "coordinateSystem": "local_cartesian_meters"
+  },
+  "levels": [
+    {
+      "id": "level-ground",
+      "name": "Ground Floor",
+      "elevationM": 0.0,
+      "floorToFloorHeightM": 3.0,
+      "orderIndex": 0
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat-brick-masonry",
+      "name": "Burnt Clay Brick Masonry (230 mm)",
+      "category": "masonry",
+      "defaultThicknessM": 0.23,
+      "colorHex": "#b45309",
+      "roughness": 0.88,
+      "metalness": 0.02,
+      "opacity": 1.0,
+      "textureHint": "brick",
+      "metadata": {}
+    },
+    {
+      "id": "mat-aac-block",
+      "name": "AAC Block Masonry (150 mm)",
+      "category": "masonry",
+      "defaultThicknessM": 0.15,
+      "colorHex": "#cbd5e1",
+      "roughness": 0.85,
+      "metalness": 0.02,
+      "opacity": 1.0,
+      "textureHint": "aac",
+      "metadata": {}
+    },
+    {
+      "id": "mat-rcc-m25",
+      "name": "Reinforced Cement Concrete M25",
+      "category": "concrete",
+      "defaultThicknessM": null,
+      "colorHex": "#94a3b8",
+      "roughness": 0.8,
+      "metalness": 0.05,
+      "opacity": 1.0,
+      "textureHint": "concrete",
+      "metadata": {}
+    },
+    {
+      "id": "mat-cement-plaster",
+      "name": "Cement Plaster Finish",
+      "category": "finish",
+      "defaultThicknessM": null,
+      "colorHex": "#e2e8f0",
+      "roughness": 0.75,
+      "metalness": 0.02,
+      "opacity": 1.0,
+      "textureHint": "plaster",
+      "metadata": {}
+    },
+    {
+      "id": "mat-timber-door",
+      "name": "Seasoned Teak / Flush Timber Door",
+      "category": "timber",
+      "defaultThicknessM": null,
+      "colorHex": "#92400e",
+      "roughness": 0.6,
+      "metalness": 0.05,
+      "opacity": 1.0,
+      "textureHint": "timber",
+      "metadata": {}
+    },
+    {
+      "id": "mat-upvc-window",
+      "name": "uPVC Glazed Window",
+      "category": "glazing",
+      "defaultThicknessM": null,
+      "colorHex": "#38bdf8",
+      "roughness": 0.15,
+      "metalness": 0.1,
+      "opacity": 0.45,
+      "textureHint": "glass",
+      "metadata": {}
+    },
+    {
+      "id": "mat-structural-steel",
+      "name": "Structural Steel Section",
+      "category": "metal",
+      "defaultThicknessM": null,
+      "colorHex": "#475569",
+      "roughness": 0.35,
+      "metalness": 0.85,
+      "opacity": 1.0,
+      "textureHint": "steel",
+      "metadata": {}
+    },
+    {
+      "id": "mat-ceramic-tile",
+      "name": "Vitrified / Ceramic Floor Tile",
+      "category": "finish",
+      "defaultThicknessM": null,
+      "colorHex": "#f1f5f9",
+      "roughness": 0.3,
+      "metalness": 0.05,
+      "opacity": 1.0,
+      "textureHint": "tile",
+      "metadata": {}
+    },
+    {
+      "id": "mat-kota-stone",
+      "name": "Polished Kota / Shahabad Stone",
+      "category": "stone",
+      "defaultThicknessM": null,
+      "colorHex": "#64748b",
+      "roughness": 0.55,
+      "metalness": 0.05,
+      "opacity": 1.0,
+      "textureHint": "stone",
+      "metadata": {}
+    }
+  ],
+  "elements": {
+    "walls": [],
+    "openings": [],
+    "rooms": [],
+    "columns": [],
+    "beams": [],
+    "slabs": [],
+    "stairs": [
+      {
+        "id": "st-bad",
+        "type": "stair",
+        "levelId": "level-ground",
+        "destinationLevelId": null,
+        "start": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "directionDeg": 0.0,
+        "widthM": 1.0,
+        "totalRiseM": 3.0,
+        "riserCount": 5,
+        "treadDepthM": 0.25,
+        "landingLengthM": 0.0,
+        "materialId": "mat-rcc-m25",
+        "metadata": {}
+      }
+    ],
+    "roofs": [],
+    "dimensions": [],
+    "annotations": [],
+    "draftingEntities": []
+  },
+  "planningParams": {
+    "targetBudgetInrPaise": null,
+    "estimateScenario": "standard"
+  },
+  "extensions": {}
+}

@@ -1,0 +1,25 @@
+{
+  "name": "buildmind-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BuildMind — AI-Powered Construction Design and Planning Studio",
+  "workspaces": [
+    "apps/web",
+    "packages/schema"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=apps/web run dev",
+    "build": "npm --workspace=packages/schema run build && npm --workspace=apps/web run build",
+    "typecheck": "npm --workspace=packages/schema run typecheck && npm --workspace=apps/web run typecheck",
+    "lint": "eslint packages/schema apps/web/src",
+    "test": "npm --workspace=packages/schema run test && npm --workspace=apps/web run test",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@playwright/test": "^1.50.1",
+    "eslint": "^9.20.0",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.24.1"
+  }
+}
